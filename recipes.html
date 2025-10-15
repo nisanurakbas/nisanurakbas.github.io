@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RecipeShare - Discover Delicious Recipes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ec6d13",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221810",
+            },
+            fontFamily: {
+              "display": ["Epilogue", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-background-light">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="px-4 lg:px-10 flex justify-center">
+<div class="flex w-full max-w-[1280px] items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f4f2f0] dark:border-b-[#3a2d21] px-4 lg:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl">local_dining</span>
+<h2 class="text-[#181411] dark:text-background-light text-xl font-bold leading-tight tracking-[-0.015em]">RecipeShare</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-[#181411] dark:text-background-light text-sm font-medium leading-normal" href="index.html">Home</a>
+<a class="text-[#181411] dark:text-background-light text-sm font-medium leading-normal" href="recipes.html">Categories</a>
+<a class="text-[#181411] dark:text-background-light text-sm font-medium leading-normal" href="about.html">Submit a Recipe</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-2">
+<div class="hidden sm:flex flex-1 justify-end max-w-xs">
+<label class="flex flex-col min-w-40 !h-10 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#897261] dark:text-background-light/50 flex border-none bg-[#f4f2f0] dark:bg-background-dark/50 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-[#181411] dark:text-background-light focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-[#f4f2f0] dark:bg-background-dark/50 focus:border-none h-full placeholder:text-[#897261] dark:placeholder:text-background-light/50 pl-2 text-base font-normal leading-normal" placeholder="Search" value=""/>
+</div>
+</label>
+</div>
+<button class="flex sm:hidden max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 aspect-square bg-[#f4f2f0] dark:bg-background-dark/50 text-[#181411] dark:text-background-light gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0">
+<span class="material-symbols-outlined">search</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDP-roF6XCxmc2_KD_C5A0Gi5BW3EZvcy30d5ETUpAGV5wWJPxxF-tWCIYcOrVAY7uIUfPHeZrAr2VqHS1VMWitaWGTK9tFOJWLJ2OLJ0E7393vyWOPDGcNqSlk-MGgepviTVL7kp-cqDeXof4xQe7KdecknMOKtueX89UisrIDk7K7TXrTi5KQe8OhQclcTwBEzxcaUSZW1Z_Xbr76AK5_6zIbP7wpZnybPtJCG_lGeHsGl030IlqkZKAY_LkmIUcLNdVAxOtKak8");'></div>
+</div>
+</div>
+</header>
+<main class="px-4 lg:px-10 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[1280px] flex-1">
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<p class="text-[#181411] dark:text-background-light text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Discover Delicious Recipes</p>
+</div>
+<div class="px-4 py-3 sm:hidden">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#897261] dark:text-background-light/50 flex border-none bg-[#f4f2f0] dark:bg-background-dark/50 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-[#181411] dark:text-background-light focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-[#f4f2f0] dark:bg-background-dark/50 focus:border-none h-full placeholder:text-[#897261] dark:placeholder:text-background-light/50 pl-2 text-base font-normal leading-normal" placeholder="Search for recipes..." value=""/>
+</div>
+</label>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-6 p-4">
+<div class="flex flex-col gap-3 pb-3 rounded-xl overflow-hidden bg-white dark:bg-background-dark/60 shadow-sm hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="A delicious looking classic lasagna" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAwdUlS0QNBDXiq67p79W8XrPDI8bjGowv0q7P1gPytrCDXaryTlPCdbFBFg_Dxfzs9WLrEaKyGAP4EyJvb3rEzxwNfEwymsV4AUZcmYWw0TEymOOyuoErfxH1HjGkbFIILxERnGdljxJhvy1iAjANrJWkSWAVNwuneSgU6Vf7U1MK79U0nVS4ppuhcdwJ4rZNCv3Q22ZaVFj4JIqyO2-OVayFleaiEF6335TqhbrvPnirFQ09jGI7iSxhx8DalU010u-k0han03mE");'></div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Classic Lasagna</p>
+<p class="text-[#897261] dark:text-background-light/70 text-sm font-normal leading-normal">A rich and savory lasagna with layers of pasta, meat sauce, and cheese.</p>
+<a class="text-primary font-bold text-sm mt-2 group-hover:underline" href="recipes.html">View Recipe</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 rounded-xl overflow-hidden bg-white dark:bg-background-dark/60 shadow-sm hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="A bowl of spicy Thai green curry" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAhxIB0hMljTcrpilRMMJvQkARiMCg-C-v48SjM6nlvbzD2FTTGs892J0iFsq6pbipIpUMKc1ARZUM3AKoICedggBLISKQIo6NH-N-Ai5Ys7ZsB8_gmaFrFlUmgZIzXzw8_gE8i01PCAZnIDkXZT5Z8x72O66SDGvs-cfkPThk0VUlkMMYUpYr5YFSA-ZMisK1zyqVRL3XKqq11aGtjmbqTU8bA_505m_WRcVGYcPVEHx57sIO2I7qCjPafv7TGCvvtdpiElNhkysU");'></div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Spicy Thai Green Curry</p>
+<p class="text-[#897261] dark:text-background-light/70 text-sm font-normal leading-normal">A flavorful and aromatic curry with a perfect balance of sweet, sour, and spicy.</p>
+<a class="text-primary font-bold text-sm mt-2 group-hover:underline" href="recipes.html">View Recipe</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 rounded-xl overflow-hidden bg-white dark:bg-background-dark/60 shadow-sm hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Chocolate lava cakes with oozing centers" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjHjG-RnTaW-IIsD3bBllP7JyOtg18XhzaWzJQP_EDWcIhJ-wKsTVj4mWd9gpJH74K0XNK-j1f-oas2MapJrDq5S0_xvRCftHwpYJDe0UstiEa6uafytslz37JqHW7KSiB1_rq7ZaGujJ47qG78DB8sFao71IXMz55_5Fse4LYITHQb-I3rAWxX7hz1IL8QAVu9apf--n8Hw_4cQwu3G21XdX32TNmf5j5d9WoxHbNKz50Y1D7R40NwsrbYaIYmccFkIqq6IehFK0");'></div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Chocolate Lava Cakes</p>
+<p class="text-[#897261] dark:text-background-light/70 text-sm font-normal leading-normal">Indulgent and decadent chocolate cakes with a molten-chocolate center.</p>
+<a class="text-primary font-bold text-sm mt-2 group-hover:underline" href="recipes.html">View Recipe</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 rounded-xl overflow-hidden bg-white dark:bg-background-dark/60 shadow-sm hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="A colorful vegan Buddha bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCpazIWaWaiNR63uo_3bbdQpmNkwQICRqUT_lk6wp_XshR0BxGFtKBFfR6KFbqSOMUcqSzgURhs7I53aFHNKBSdPBI0Si96KWFXFeSyaP8qt2_GESBK50dz2tkdVBl8hKU9dh5OPnWKA-LY4L6c2d8l3Dh7LwE7isFWCo6u5RkIMGab2rAmcpdHZRN24nvDn7y7OTOaYWWWDczxsvCgcUjhsyjhDYJwF2qq3dElr8uAVjWjgLT9fgK6M1UrT3NmthUvU2q0-qgI3Jc");'></div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Vegan Buddha Bowl</p>
+<p class="text-[#897261] dark:text-background-light/70 text-sm font-normal leading-normal">A healthy and vibrant bowl with a mix of fresh vegetables, quinoa, and a tahini dressing.</p>
+<a class="text-primary font-bold text-sm mt-2 group-hover:underline" href="recipes.html">View Recipe</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 rounded-xl overflow-hidden bg-white dark:bg-background-dark/60 shadow-sm hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Grilled salmon with asparagus" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDwiOB_ZDnfBs4hl0A7sU8xUHgTjRMPmDEkN16TwGvEqJ36_Njq7oMGxdIZ81hqpov0e5zPRrvQ5_PxBkdKE4vkehe5wRo9yT3X7aGUp-ECRF_InEeH81dT87XifFlTJ1hR4AXerxq3De7fxESXhafX1LHM52ofzV_zM1aX9aXOlURhbeRT7pqyNkiTeAxiiYOKIhoSCgqtM49eb3fHyF2GdZAQllVLOhSq_f8qHSDvRlZV53GhFJSqyRI6LeeNJApMrLGeResNfLg");'></div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Grilled Salmon with Asparagus</p>
+<p class="text-[#897261] dark:text-background-light/70 text-sm font-normal leading-normal">A simple yet elegant dish with perfectly grilled salmon and tender asparagus.</p>
+<a class="text-primary font-bold text-sm mt-2 group-hover:underline" href="recipes.html">View Recipe</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 rounded-xl overflow-hidden bg-white dark:bg-background-dark/60 shadow-sm hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="A homemade pizza" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDodepjCdkJCEJdj-tQe4hgZEmN_0cznOVgYFAzp0O3859vRdhoDyjHegIqMDzae1xPx5DuLVhFuyaiXJtvv15I1jC15pZCqkIOLB4Vr3VOV7JoA-iZDRvErQ906quxNQFpCWRNnhgp9IvwG6S1h1B9HzEwVIckYj3KoAQv-1dOu6LUG6UOQjX-CBca6EPmFmhTr0cesDU6DMwoSlq2D12EDVnOyFTNZQ6hPBiwWiuBjakaPlTXfRX7cuKcryV3kP_nEe1gRX9Lpo");'></div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Homemade Pizza</p>
+<p class="text-[#897261] dark:text-background-light/70 text-sm font-normal leading-normal">A classic pizza with a crispy crust, tangy tomato sauce, and gooey mozzarella cheese.</p>
+<a class="text-primary font-bold text-sm mt-2 group-hover:underline" href="recipes.html">View Recipe</a>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-center p-4">
+<a class="flex size-10 items-center justify-center text-[#181411] dark:text-background-light" href="#">
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+</a>
+<a class="text-sm font-bold leading-normal tracking-[0.015em] flex size-10 items-center justify-center text-white rounded-full bg-primary" href="#">1</a>
+<a class="text-sm font-normal leading-normal flex size-10 items-center justify-center text-[#181411] dark:text-background-light rounded-full" href="#">2</a>
+<a class="text-sm font-normal leading-normal flex size-10 items-center justify-center text-[#181411] dark:text-background-light rounded-full" href="#">3</a>
+<span class="text-sm font-normal leading-normal flex size-10 items-center justify-center text-[#181411] dark:text-background-light rounded-full" href="#">...</span>
+<a class="text-sm font-normal leading-normal flex size-10 items-center justify-center text-[#181411] dark:text-background-light rounded-full" href="#">10</a>
+<a class="flex size-10 items-center justify-center text-[#181411] dark:text-background-light" href="#">
+<span class="material-symbols-outlined text-lg">chevron_right</span>
+</a>
+</div>
+</div>
+</main>
+<footer class="bg-white dark:bg-background-dark/60 mt-10">
+<div class="px-4 lg:px-10 flex justify-center">
+<div class="w-full max-w-[1280px] py-10 px-4 lg:px-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-[#181411] dark:text-background-light font-bold mb-4">RecipeShare</h3>
+<p class="text-[#897261] dark:text-background-light/70 text-sm">Sharing the joy of cooking, one recipe at a time.</p>
+</div>
+<div>
+<h3 class="text-[#181411] dark:text-background-light font-bold mb-4">Links</h3>
+<ul class="space-y-2 text-sm">
+<li><a class="text-[#897261] dark:text-background-light/70 hover:text-primary" href="about.html">About Us</a></li>
+<li><a class="text-[#897261] dark:text-background-light/70 hover:text-primary" href="contact.html">Contact</a></li>
+<li><a class="text-[#897261] dark:text-background-light/70 hover:text-primary" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-[#181411] dark:text-background-light font-bold mb-4">Follow Us</h3>
+<div class="flex space-x-4">
+<!-- Icons will be added here -->
+</div>
+</div>
+<div>
+<h3 class="text-[#181411] dark:text-background-light font-bold mb-4">Newsletter</h3>
+<p class="text-[#897261] dark:text-background-light/70 text-sm mb-2">Get the latest recipes delivered to your inbox.</p>
+<form class="flex">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-l-lg text-[#181411] dark:text-background-light focus:outline-0 focus:ring-2 focus:ring-primary/50 border-gray-300 dark:border-background-dark/80 bg-[#f4f2f0] dark:bg-background-dark/80 h-10 placeholder:text-[#897261] dark:placeholder:text-background-light/50 px-4 text-sm font-normal leading-normal" placeholder="Your email" type="email"/>
+<button class="bg-primary text-white px-4 rounded-r-lg h-10 text-sm font-bold">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="border-t border-solid border-t-[#f4f2f0] dark:border-t-[#3a2d21] mt-8 pt-6 text-center text-sm text-[#897261] dark:text-background-light/70">
+<p>© 2023 RecipeShare. All rights reserved.</p>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

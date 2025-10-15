@@ -1,12 +1,157 @@
-<!doctype html>
-<html lang="tr">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Hoşgeldiniz — nisanurakbas</title>
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Food Recipe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec6d13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221810",
+                    },
+                    fontFamily: {
+                        "display": ["Epilogue"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
 </head>
-<body>
-  <h1>Merhaba — Ben nisanurakbas</h1>
-  <p>Bu, <code>https://nisanurakbas.github.io</code> adresindeki kişisel başlangıç sayfamdır.</p>
-</body>
-</html>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f4f2f0] dark:border-b-background-dark px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-[#181411] dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clippath id="clip0_6_319">
+<rect fill="white" height="48" width="48"></rect>
+</clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Food Recipe</h2>
+</div>
+<div class="flex items-center gap-9">
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="recipes.html">Tarifler</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="about.html">Hakkında</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="#">Blog</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="contact.html">İletişim</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Giriş Yap</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f4f2f0] dark:bg-primary/20 dark:text-white text-[#181411] text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Kayıt Ol</span>
+</button>
+</div>
+</header>
+<main class="flex flex-col gap-10 py-10">
+<div class="@container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4" data-alt="A delicious looking pasta dish on a rustic table." style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuANvatkit-rYl8jcbzumN_kl_FmMEF4avRhpoXolA4Vy4UTQhTwHErjfE3_w7McZEhTAZkvDupZ8bu3cqCYo5QmpZ-TJpdqo-9JCjtzLYQ-yrgWSZQ1DwN1okyhLRN5xEiug3ush7HOadAYhKUCNEjHOnG8t7cJ8v2GJCpeV5sc9YQlL6lixUP2ygPh2wRLdbrh5J2rhvKtuiqGbYmvLVBlnfpDQu6HsTO0W9j-4uCMXfGh3NwrlW374VRb8UoJg-AxBxpWLVn4tyo");'>
+<div class="flex flex-col gap-4 text-center max-w-xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">Lezzetli Tarifleri Keşfedin ve Paylaşın</h1>
+<h2 class="text-white text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">En iyi yemek tariflerini bulabileceğiniz ve kendi tariflerinizi paylaşabileceğiniz bir platform.</h2>
+</div>
+<button onclick="location.href='recipes.html'" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Tarifleri Keşfet</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#897261] dark:text-white/70 flex border-none bg-[#f4f2f0] dark:bg-background-dark/50 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181411] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#f4f2f0] dark:bg-background-dark/50 focus:border-none h-full placeholder:text-[#897261] dark:placeholder:text-white/70 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Ne pişirmek istersin?" value=""/>
+</div>
+</label>
+</div>
+<div>
+<h2 class="text-[#181411] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Öne Çıkan Tarifler</h2>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-4 p-4">
+<div class="flex flex-col gap-3 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Spaghetti Carbonara" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDtCQ1Psym1SyXvkcB1GSBeAgRFf72mVJL1agUn7RajvNZkudFbe9mIU3dwLPMloyoOw6SLrhqLJRzgGbZc913bIogqi5SQsQTBPPO0OpHUEj3TyvOiJMtcVNAVx33pYdfYij6_eVO3EEgqT6TB11jCvVRTz5r20sDc4xqrT3mqSCZoTfOuqv0EDfPONAn4LYm1cw1nH1n6Wyf1Fq_JIlf6iH2A_GpQ_-vh8h-AbG9oWgK_T0HxrxADHwm11G05p39s9vg9sRjDjQ4");'></div>
+<div>
+<p class="text-[#181411] dark:text-white text-base font-medium leading-normal">Spaghetti Carbonara</p>
+<p class="text-[#897261] dark:text-white/70 text-sm font-normal leading-normal">Klasik İtalyan Makarnası</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Chicken Alfredo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAsG3CzSi3hi_fgmL_A9THklRNJDcbHcZK8UvHFwIHW8ZSOyIqN6d4TifXfeDc6WDOhIz48TOWgZz4Af4R9NBPQtZPy8Xa1TFnaUcbeQxDoZYaSAZ2zZF2syiAZ7gR-8hS3eBBGeLE6xNBZAb_FTSS4blntuG3vUtg28P57DZjUOkpZjI3w_qZrjTXr54f57xCyu80n9exlBjSBS17sN3qSuXwZQEkn_S3rc_5XuC8v6V4qhdzyYNPjOaO3f6grYBQ5waFe2uk34WU");'></div>
+<div>
+<p class="text-[#181411] dark:text-white text-base font-medium leading-normal">Chicken Alfredo</p>
+<p class="text-[#897261] dark:text-white/70 text-sm font-normal leading-normal">Kremalı Tavuklu Makarna</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Vegan Burger" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9V1AHUUibznhwAKqxzn8np8kkthKYsv2rZpuX1YiSVlXwILF2z9EMoP88XkqJ47s91gaKr5KxsIwrfWCE3C0rpm8NrDXuMf4iX2nva5kXVtWrQtJG7PumlA5ivYaBP1KBE0RLSX9GCGO8mZUAb2tCrcBHXoovvmJCz2cWf8GlatcdpmoTC-3BEtwEg6BqviQsoLWu6hQAgma8U0lfGQprgP-9Zuu7G9aponsKSxEblyej8xlpig0UMdNi2l1CVX8zZzHnlRY9QGo");'></div>
+<div>
+<p class="text-[#181411] dark:text-white text-base font-medium leading-normal">Vegan Burger</p>
+<p class="text-[#897261] dark:text-white/70 text-sm font-normal leading-normal">Sağlıklı ve Lezzetli Vegan Burger</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Chocolate Cake" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZ4c9Bls90ce5EaLa-NTjVesD7ZErD0dCOUqvufWbO22aWZGK2174lZAF8VuQ4tyKxft5-kkP5YPk0ROdA8x1xfQ5diNYcc_Cj67VZUhPrpkQnyDTMmV4EI6yvKRzhJUvTRIVhxkd_59Dn_6AfYvRfdxBxzh1o0BwUsNViBaT1WG6JQ_PrpUnbvJ19saiuqUjNQH7A6mockur67VSN5narySbaLkoPBfUEBEWxe8jOtacr6wmF_YbvdLxKHPsUGmXmt1bIDpLcMVE");'></div>
+<div>
+<p class="text-[#181411] dark:text-white text-base font-medium leading-normal">Chocolate Cake</p>
+<p class="text-[#897261] dark:text-white/70 text-sm font-normal leading-normal">Yoğun Çikolatalı Tatlı</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-solid border-t-[#f4f2f0] dark:border-t-background-dark/50 px-10 py-8 text-center text-[#897261] dark:text-white/70 text-sm">
+<div class="flex justify-between items-center">
+<p>© 2023 Food Recipe. All rights reserved.</p>
+<div class="flex gap-4">
+<a href="#">Terms of Service</a>
+<a href="#">Privacy Policy</a>
+<div class="flex gap-2">
+<a href="#"><img alt="Facebook" class="h-5 w-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6axg8Z_BSBoQ8qdzb0cBvXchVz2zodZwUI2Zt_DIJIXp1RIf-I8jcgu--0FSICGwABFy6JBaHxJeBwZx66Q3Wfp99ZwTFJXjm3Xceb3Ii-tQh5t7AxmYqLBibC-T35c-1bSUHja6fywGJ1LkCkfSnlfw5Aei2Hn3aVVXeJ-FUU5lYshi2fV2b12_lMW6TNzq7kyolrAq0WYDOO9CafPY7Ha5jatfxy-SuQuctiZlGSAuDhGXbXWYnMaDfE61d4Ek-BYUB732jkCs"/></a>
+<a href="#"><img alt="Instagram" class="h-5 w-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWeZcv5x5WnSXOhm-ZvGvvyf5T3mgPe7BeqnFu2qxln_79FRRRGqYVsoGHUCzEpMoqL2ihMQcJhmN-kJQ-_mUv0pKikaPxOQoZ_8zWYTt2DFqBD3i4fHAALwlXeM1CEdI5_xni5Yr8Awz0N3QqcXJhKJ_zRQDHNbAmu65HPj3yE-Ws5_8H_PH-2nYSkfYSBIlh7KQM2ZNKekGJNg1SqNtl2DaJSnkCeostrTcP4JPpY7uxyRGlIggbKRKop1z8RjyyylWAaRaqmNM"/></a>
+<a href="#"><img alt="Twitter" class="h-5 w-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW2VuxGceGKp7b1-xyWtRtcy0oOblkWeEbo2mnSEVK2-ECm7lVKZIROD3Lt71iXpV5UvJ1BgqdJxzskDsuHsbQ7xGziE1t6y4tlIAtdU4EpHuOR0O4wsObnznO84FXwVotqg6xNwJUbXkTHx0iSPRNeyqZxz9bzgBpcB1vXGzjYbg-iQXYZuaO1BSwgEoy1GZBzEgWxZqYwXC0vEF6VWueO3LegtRBJPmAzFfXOYVE8beonbzbWvoxxPVohuzjBwooYE6r0t8Df3o"/></a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
